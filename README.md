@@ -165,7 +165,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (335 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (356 KB)
 
 ### Search jobs posted this week
 
@@ -203,7 +203,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-recent.mjs) · [cURL](examples/curl/search-recent.sh) · [Output sample](output-samples/search-recent.json) (174 KB)
+[Node.js](examples/nodejs/search-recent.mjs) · [cURL](examples/curl/search-recent.sh) · [Output sample](output-samples/search-recent.json) (166 KB)
 
 ### Search jobs in another country and language
 
@@ -242,7 +242,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-spain.mjs) · [cURL](examples/curl/search-spain.sh) · [Output sample](output-samples/search-spain.json) (81 KB)
+[Node.js](examples/nodejs/search-spain.mjs) · [cURL](examples/curl/search-spain.sh) · [Output sample](output-samples/search-spain.json) (83 KB)
 
 ## Example output
 
@@ -252,54 +252,52 @@ A real response from `GET /v1/google/jobs/search`, trimmed to the first items of
 {
   "jobs": [
     {
-      "title": "Lead Data Analyst - New Games - Peoplefun",
-      "company_name": "Tripledot Studios",
+      "title": "Data Analytics Manager",
+      "company_name": "United Airlines",
       "location": "Chicago, IL",
-      "via": "Indeed",
-      "url": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst+Chicago&htidocid=rG0lydiSH4fWLUAHAAAAAA%3D%3D&hl=en-US&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXMsQrCMBCAYVx9BKebRRsRXHRRFIpSRNC9XNsziaS50Lt…",
-      "description": "Who are we?\n  \n Tripledot Studios is one of the largest independent mobile games companies in the world.\n\n  \nWe are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios.\n\n  \nOur expanded…",
-      "salary": "135K–175K a year",
+      "via": "United Airlines Jobs",
+      "url": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst+Chicago&htidocid=OIE_13KzKSlVSsSZAAAAAA%3D%3D&hl=en-US&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXLsQrCMBAAUFz7CQ5ys9hGBBedioIoOjqXazySSLwLuRv…",
+      "description": "Achieving our goals starts with supporting yours. Grow your career, access top-tier health and wellness benefits, build lasting connections with your team and our customers, and travel the world using our extensive route…",
+      "salary": null,
       "job_type": "Full-time",
       "schedule_type": "Full-time",
       "work_from_home": false,
-      "posted_at": "22 hours ago",
-      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThsfPwtMCbYOf9Rlt2eDn2gG4JZ5J6EB_YI2AU&s=0",
+      "posted_at": "2 days ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9wbfpL6Zc16qcPYGi7wYb3uLVg0RDTBZsvyOF&s=0",
       "apply_options": [
         {
-          "source": "Apply on Indeed",
-          "title": "Apply on Indeed",
-          "link": "https://www.google.com/goto?url=CAESvgEBxCJF19wGQSZsJtUVEwd2ssLotokC_TRVxNxu76h5WOkRgJcQAlDFoAb8SbrC_oNfrkFH1Z6oy-JSxlJMtiq2qlz4djvySG_xczdFDjr7ow2ZJrR2Esk-vKBA_jxK3fdb5lLey-UARjYIzwlw-JcB2q32xMdsWVhTU23qNKahZ2XjUtEfNZI7…"
+          "source": "Apply on United Airlines Jobs",
+          "title": "Apply on United Airlines Jobs",
+          "link": "https://www.google.com/goto?url=CAES0wEBxCJF1_GSU48MyWs7t34_m0lucphrfeUD29LnOUvN0RwlTOz3RVj8W5RzQNymPOvGKnEzjzAISmq3dwWkI1svmjGkyocm5iJPmmDXSJV1E0I1DOeSvlNUi7iCUZ64FBqjZ4K_SKuxOU7HPWMROjo0ZJXbkrxixqPTM_fxDoX-RCoN6KL_GmhP…"
         }
       ],
       "apply_links": [
-        "https://www.google.com/goto?url=CAESvgEBxCJF19wGQSZsJtUVEwd2ssLotokC_TRVxNxu76h5WOkRgJcQAlDFoAb8SbrC_oNfrkFH1Z6oy-JSxlJMtiq2qlz4djvySG_xczdFDjr7ow2ZJrR2Esk-vKBA_jxK3fdb5lLey-UARjYIzwlw-JcB2q32xMdsWVhTU23qNKahZ2XjUtEfNZI7…"
+        "https://www.google.com/goto?url=CAES0wEBxCJF1_GSU48MyWs7t34_m0lucphrfeUD29LnOUvN0RwlTOz3RVj8W5RzQNymPOvGKnEzjzAISmq3dwWkI1svmjGkyocm5iJPmmDXSJV1E0I1DOeSvlNUi7iCUZ64FBqjZ4K_SKuxOU7HPWMROjo0ZJXbkrxixqPTM_fxDoX-RCoN6KL_GmhP…"
       ],
       "job_highlights": {
         "qualifications": [
-          "6+ years analytics experience, including time in product or games analytics"
+          "Bachelor's degree in Bachelor of Engineering, Bachelor of Technology, or equivalent in computer science or related STEM field"
         ],
         "responsibilities": [
-          "PeopleFun Games is looking for a Lead Data Analyst to own analytics for our New Games division, which rapidly prototypes and market-tests multiple game concepts"
+          "This role is crucial in translating complex data into actionable insights that inform business strategy, optimize operations, and drive growth"
         ],
         "benefits": [
-          "Time Off: Flexible Discretionary Time Off policy in addition to bank holidays to relax and refresh throughout the year"
+          "The base pay range for this role is $112,480.00 to $146,540.00"
         ]
       },
       "extensions": [
-        "22 hours ago"
+        "2 days ago"
       ],
-      "job_id": "rG0lydiSH4fWLUAHAAAAAA==",
+      "job_id": "OIE_13KzKSlVSsSZAAAAAA==",
       "detected_extensions": {
-        "posted_at": "22 hours ago",
-        "salary": "135K–175K a year",
-        "schedule_type": "Full-time",
-        "qualifications": "No degree mentioned"
+        "posted_at": "2 days ago",
+        "schedule_type": "Full-time"
       }
     }
   ],
   "pagination": {
     "current": 1,
-    "next": "2.ErcDCvcCQUREYldlWTZCbWFwWVpFalVBTVhyam85VVdJWXdkdXc4YjQ0VFk4bjVtZk9KUVd4dTQ2bXE1YWx2U1J5SUQxZjFiaHBIU2JwQjZxakYwZUNtcGNOVml1NzhhbmxSR3ZLVG5BR2lrSXJNWUNab2FFSWZFNWVLc21UR1JndUJfMzgwVUdaYzRzVzdiUENUb2gwVHRQWW9mN2ctSUlaS0…",
+    "next": "2.ErcDCvcCQUREYldlWnZWN2VFdnh3STJ5eE5laXZaZ1MtWXJjNkdFc3dQa3V2UDNGc2ZTNll2dGhPNG1oa3RtZmU4aDJ0bnNsZHNMVnk3SXZFbU1yRDE3dDBSZG93cDE5dW1CbE9zZG9LU2x6RUl2bGZzSG1pczA1WU9Jd3JtTnU5SUY4VzdrVFJZYTJ6RDhVSUJVb3lZbmM2S1FMaHlkYUlfd3…",
     "total_results": null,
     "total_pages": null,
     "page_no": {}

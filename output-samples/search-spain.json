@@ -11,7 +11,7 @@
       "job_type": "A tiempo completo",
       "schedule_type": "A tiempo completo",
       "work_from_home": false,
-      "posted_at": "hace 21 horas",
+      "posted_at": "hace 1 día",
       "thumbnail": null,
       "apply_options": [
         {
@@ -31,12 +31,12 @@
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 21 horas",
+        "hace 1 día",
         "A tiempo completo"
       ],
       "job_id": "BXo-RVq_WULAiEa5AAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 21 horas",
+        "posted_at": "hace 1 día",
         "schedule_type": "A tiempo completo"
       }
     },
@@ -51,7 +51,7 @@
       "job_type": "A tiempo completo",
       "schedule_type": "A tiempo completo",
       "work_from_home": false,
-      "posted_at": "hace 8 horas",
+      "posted_at": "hace 11 horas",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhm5QNmHsO7abEVE6G7cTIYyVKBxMq3l4u22gn&s=0",
       "apply_options": [
         {
@@ -65,13 +65,13 @@
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 8 horas",
+        "hace 11 horas",
         "De 1.300 € a 1.650 € al mes",
         "A tiempo completo"
       ],
       "job_id": "OVbuPFlLQ7UgTTEyAAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 8 horas",
+        "posted_at": "hace 11 horas",
         "salary": "De 1.300 € a 1.650 € al mes",
         "schedule_type": "A tiempo completo"
       }
@@ -87,7 +87,7 @@
       "job_type": "A tiempo parcial",
       "schedule_type": "A tiempo parcial",
       "work_from_home": false,
-      "posted_at": "hace 13 horas",
+      "posted_at": "hace 16 horas",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC_pGNp-zoCtaGtYaz8QBtXbCd-kQ9f18WtnUO&s=0",
       "apply_options": [
         {
@@ -101,12 +101,12 @@
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 13 horas",
+        "hace 16 horas",
         "A tiempo parcial"
       ],
       "job_id": "uyNdi-DkzqyabBU8AAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 13 horas",
+        "posted_at": "hace 16 horas",
         "schedule_type": "A tiempo parcial"
       }
     },
@@ -189,7 +189,7 @@
       "job_type": "A tiempo parcial",
       "schedule_type": "A tiempo parcial",
       "work_from_home": false,
-      "posted_at": "hace 8 horas",
+      "posted_at": "hace 11 horas",
       "thumbnail": null,
       "apply_options": [
         {
@@ -203,12 +203,12 @@
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 8 horas",
+        "hace 11 horas",
         "A tiempo parcial"
       ],
       "job_id": "xi0cxxjE4qHSZnc3AAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 8 horas",
+        "posted_at": "hace 11 horas",
         "schedule_type": "A tiempo parcial"
       }
     },
@@ -223,7 +223,7 @@
       "job_type": "A tiempo completo",
       "schedule_type": "A tiempo completo",
       "work_from_home": false,
-      "posted_at": "hace 18 horas",
+      "posted_at": "hace 22 horas",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1jok0ihd4nTegK7JDNex7FikVFTu9oRPUsfSM&s=0",
       "apply_options": [
         {
@@ -261,12 +261,12 @@
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 18 horas",
+        "hace 22 horas",
         "A tiempo completo"
       ],
       "job_id": "5nkM0zpKp-kwrL_eAAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 18 horas",
+        "posted_at": "hace 22 horas",
         "schedule_type": "A tiempo completo"
       }
     },
@@ -281,7 +281,7 @@
       "job_type": "A tiempo completo",
       "schedule_type": "A tiempo completo",
       "work_from_home": false,
-      "posted_at": "hace 1 día",
+      "posted_at": "hace 2 días",
       "thumbnail": null,
       "apply_options": [
         {
@@ -295,13 +295,13 @@
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 1 día",
+        "hace 2 días",
         "De 1.400 € a 1.550 € al mes",
         "A tiempo completo"
       ],
       "job_id": "ucCwWfiuhDaQQcmaAAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 1 día",
+        "posted_at": "hace 2 días",
         "salary": "De 1.400 € a 1.550 € al mes",
         "schedule_type": "A tiempo completo"
       }
@@ -341,42 +341,78 @@
       }
     },
     {
-      "title": "Camarero/a (turno partido) - URSO Hotel & SPA",
-      "company_name": "Urso Hotel & SPA 5*",
-      "location": "Madrid",
-      "via": "Turijobs",
-      "url": "https://www.google.com/search?ibp=htl;jobs&q=camarero&htidocid=hrp0LfotLvM88s8lAAAAAA%3D%3D&hl=es-ES&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_03NMQrCQBBAUWxzBEGYSjRgVoQ0sVILLRTFkDpMskMS2WTW3QnkTB7B1otpOptf_he8JsH5gC06cqwQFtK7jsGik0bzElaQ3dMrnFjIwBzS2y6B_eftnz1pBE1ArTXEQB0cmStD020tYn2ilPcmqrygNGVUcqu4o4IH9eDCj8l9_UOtQaF8E6-HyHZVOMuc538N4nB8X1C7Rn8BdMuV_60AAAA&shmds=v1_Ac3VAoyV2m22agqlPy7ThBJmiUETxM6c7bIo2FaNqjvTPXHnpw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=camarero&htidocid=hrp0LfotLvM88s8lAAAAAA%3D%3D",
-      "description": "¡Únete al Hotel URSO & Spa y pasa a formar parte de un equipo dinámico y en constante desarrollo! Nos encantaría contar contigo para formar parte de nuestro equipo de sala como CAMARERO/A. Descripción del Hotel: URSO Hotel & SPA es un sofisticado hotel boutique de 5 estrellas. Un oasis en medio del asfalto, en pleno centro de Madrid. Concebido en una construcción palaciega de principios del Siglo XX, URSO conserva la estética neoclásica del palacio en el que se encuentra, combinando su carácter señorial de la arquitectura burguesa de Madrid con lo moderno, donde permite al huésped disfrutar del lujo de sentirse como en casa. Ofrece 79 amplias y luminosas habitaciones, incluyendo 15 Junior Suites y 5 Suites con terraza privada y un Spa con una zona de aguas, galardonado como mejor Spa de lujo y además de múltiples zonas para eventos privados. Además, ofrece un restaurante a la carta 'Casa Felisa' donde podrás disfrutar de la gastronomía tradicional de estilo madrileño, una buena manera de compartir ese momento especial con los tuyos. ¿Por qué elegir Urso? ¿Qué podemos ofrecerte? * Ambiente Dinámico y Colaborativo: En URSO Hotel & Spa, cada día es una nueva oportunidad para aprender y crecer en un entorno que valora tanto los valores como las ideas innovadoras. Puedes ser proactivo, asumir responsabilidades adicionales y contribuir significativamente al éxito del hotel. Además, disfrutarás de una cultura laboral que equilibra profesionalidad con diversión, en un equipo que se preocupa por tu bienestar y te hace sentir parte de una gran familia. * Cohesión y Compañerismo: Disfrutamos trabajando juntos, compartimos buenos momentos y, lo más importante, nos apoyamos mutuamente, independientemente del departamento al que pertenezcamos. Esta relación se va más allá, creando un sentimiento de comunidad que se traduce en un ambiente laboral positivo y enriquecedor. * Crecimiento y Desarrollo Continuos: En URSO Hotel & Spa, tu desarrollo personal y profesional es una prioridad. Ofrecemos un entorno que fomenta tu evolución mediante formación continua y feedback constructivo. Cada día, tendrás oportunidades para aprender algo nuevo, asumir desafíos y desarrollar tus habilidades. Participarás en diversos proyectos y programas de cross-training, y realizamos evaluaciones anuales de desempeño para asegurar tu avance continuo en la carrera. * Atención Personalizada a los Clientes: Al ser un hotel con un enfoque en el servicio personalizado, cada miembro del equipo tiene la oportunidad de conectar verdaderamente con los huéspedes, ofreciendo un trato cercano que marca la diferencia. ¡Aplica ahora y sé parte de nuestra familia! En el Hotel URSO, no solo serás parte de un equipo comprometido con la excelencia, sino que también experimentarás el valor de un entorno de trabajo que te apoya y te inspira a dar lo mejor de ti. ¡te estamos esperando!",
+      "title": "Camarero/a sala premium.",
+      "company_name": "adecco",
+      "location": "Segovia",
+      "via": "Adecco",
+      "url": "https://www.google.com/search?ibp=htl;jobs&q=camarero&htidocid=fdR9aQZGviqMFPp5AAAAAA%3D%3D&hl=es-ES&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_x3MvQ3CMBAGUNGmo6W6msJGSAgpdKRgAAaILs4nJ8jOGZ-DsgIr0bIYP80rX_VcVceGI2dksUzKgSllxHGOpqbz-6X3GT1TD0JMAUKY6CLiAzanoZSktbWqwXgtXEZnnEQrEzpZ7E06_dHq8P1T4IJ2f9gtJk1-u-Yezv27K7w8Rv4ATIdxRowAAAA&shmds=v1_Ac3VAow61OxMsXHbDJRCVXH0JwrxswitEKS3F_UxzUVz4EiPQg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=camarero&htidocid=fdR9aQZGviqMFPp5AAAAAA%3D%3D",
+      "description": "¿Te apasiona la hostelería de calidad y disfrutas ofreciendo una experiencia excelente al cliente? Buscamos un/a Camarero/a de Sala con experiencia consolidada para incorporarse a un proyecto estable dentro de un reconocido grupo empresarial de Segovia.\n\nTrabajarás en un restaurante ubicado en un entorno privilegiado, formando parte de un equipo profesional.\n\n¿Cuáles serán tus funciones?\n\n-Atención y servicio en sala, garantizando una experiencia impecable y cercana al cliente.\n\n- Toma de comandas y asesoramiento sobre la oferta gastronómica.\n\n- Preparación y montaje de mesas.\n\n- Servicio de alimentos y bebidas siguiendo estándares de calidad elevados.\n\n- Apoyo puntual en barra cuando las necesidades del servicio lo requieran.\n\n- Coordinación con cocina y resto del equipo para asegurar un servicio fluido.\n\n- Mantenimiento del orden y limpieza de las zonas de trabajo.\n\n\n\n\n\nEn Adecco creemos en la igualdad de oportunidades y apostamos por el Talento Sin Etiquetas\n\nRequisitos\n-Vehículo propio.\n\nExperiencia mínima de 5 años como camarero/a de sala en restaurantes, hoteles o establecimientos de nivel.\n\n-Valorable experiencia en restauración gastronómica o servicio premium.\n\n-Excelentes habilidades de atención al cliente y orientación al detalle.\n\n-Capacidad para trabajar con autonomía y en equipo.\n\n-Buena presencia e imagen profesional acorde al entorno del establecimiento.\n\n-Vehículo propio para desplazarse al centro de trabajo.\n\n-Residencia en Segovia o alrededores.\n\n¿Qué ofrecemos?\n-Contratación indefinida desde el inicio.\n\n-De lunes a Domingo, descanso de martes. Horario de 10/11:00 a 17/18:00.\n\n-Jornada completa de 40 horas semanales.\n\n-Incorporación a un proyecto estable y con recorrido profesional.\n\n-Buen ambiente de trabajo y equipo consolidado.\n\n-Posibilidad de formar parte de un grupo empresarial en expansión dentro del sector de la hostelería.\n\n-Entorno de trabajo exclusivo y cuidado.\n\n-Salario según experiencia aportada y valía profesional.",
       "salary": null,
       "job_type": "A tiempo completo",
       "schedule_type": "A tiempo completo",
       "work_from_home": false,
-      "posted_at": "hace 2 días",
-      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAj5pzzTR1CEPZGrwC1ojq7IhpNfExO7vxEOV3&s=0",
+      "posted_at": "hace 7 días",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO80g8WxHRCu7VZmDh65_U5mhrF3ZV9xppWLn4&s=0",
       "apply_options": [
         {
-          "source": "Turijobs",
-          "title": "Solicitar en Turijobs",
-          "link": "https://www.turijobs.com/es-es/oferta-trabajo/madrid/camarero-a-turno-partido-urso-hotel-spa/363506?utm_campaign=google_jobs_apply"
+          "source": "Adecco",
+          "title": "Solicitar en Adecco",
+          "link": "https://www.adecco.com/es-es/ofertas-trabajo/jobid/1a8c2d6626a7232d21559d3ad897860f"
         },
         {
-          "source": "Trabajo.org",
-          "title": "Solicitar en Trabajo.org",
-          "link": "https://es.trabajo.org/oferta-3206-f66c8520e2029f004750f309bcc78b79?utm_campaign=google_jobs_apply"
+          "source": "Talent.com",
+          "title": "Solicitar en Talent.com",
+          "link": "https://es.talent.com/view?id=647490567419931425"
+        },
+        {
+          "source": "Jobijoba",
+          "title": "Solicitar en Jobijoba",
+          "link": "https://www.jobijoba.es/oferta-empleo/69/ca8267df683bcc2250a1c75d586a3f9a?utm_campaign=google_jobs_apply"
+        },
+        {
+          "source": "JobLeads",
+          "title": "Solicitar en JobLeads",
+          "link": "https://www.jobleads.com/es/job/camarero-a-sala-premium--segovia--ebf4f7b3a64490170d84c0504c97c6a4d?utm_campaign=google_jobs_apply"
+        },
+        {
+          "source": "Job Today",
+          "title": "Solicitar directamente en Job Today",
+          "link": "https://jobtoday.com/es/trabajo/camarero-a-yGb0j9?utm_campaign=google_jobs_apply"
+        },
+        {
+          "source": "Milanuncios",
+          "title": "Solicitar en Milanuncios",
+          "link": "https://www.milanuncios.com/cocineros-y-camareros/camarero-a-coctelero-a-583518420.htm?utm_campaign=google_jobs_apply"
+        },
+        {
+          "source": "Jooble",
+          "title": "Solicitar en Jooble",
+          "link": "https://es.jooble.org/jdp/5804846265001130462?utm_campaign=google_jobs_apply"
+        },
+        {
+          "source": "Acciontrabajo",
+          "title": "Solicitar en Acciontrabajo",
+          "link": "https://esp.acciontrabajo.com/empleo-de-camarero-a-segovia-segovia-segovia-IZ2B6q09gEqRSBoMKGiLY?utm_campaign=google_jobs_apply"
         }
       ],
       "apply_links": [
-        "https://www.turijobs.com/es-es/oferta-trabajo/madrid/camarero-a-turno-partido-urso-hotel-spa/363506?utm_campaign=google_jobs_apply",
-        "https://es.trabajo.org/oferta-3206-f66c8520e2029f004750f309bcc78b79?utm_campaign=google_jobs_apply"
+        "https://www.adecco.com/es-es/ofertas-trabajo/jobid/1a8c2d6626a7232d21559d3ad897860f",
+        "https://es.talent.com/view?id=647490567419931425",
+        "https://www.jobijoba.es/oferta-empleo/69/ca8267df683bcc2250a1c75d586a3f9a?utm_campaign=google_jobs_apply",
+        "https://www.jobleads.com/es/job/camarero-a-sala-premium--segovia--ebf4f7b3a64490170d84c0504c97c6a4d?utm_campaign=google_jobs_apply",
+        "https://jobtoday.com/es/trabajo/camarero-a-yGb0j9?utm_campaign=google_jobs_apply",
+        "https://www.milanuncios.com/cocineros-y-camareros/camarero-a-coctelero-a-583518420.htm?utm_campaign=google_jobs_apply",
+        "https://es.jooble.org/jdp/5804846265001130462?utm_campaign=google_jobs_apply",
+        "https://esp.acciontrabajo.com/empleo-de-camarero-a-segovia-segovia-segovia-IZ2B6q09gEqRSBoMKGiLY?utm_campaign=google_jobs_apply"
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 2 días",
+        "hace 7 días",
         "A tiempo completo"
       ],
-      "job_id": "hrp0LfotLvM88s8lAAAAAA==",
+      "job_id": "fdR9aQZGviqMFPp5AAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 2 días",
+        "posted_at": "hace 7 días",
         "schedule_type": "A tiempo completo"
       }
     }
@@ -393,7 +429,7 @@
       "job_type": "A tiempo completo",
       "schedule_type": "A tiempo completo",
       "work_from_home": false,
-      "posted_at": "hace 21 horas",
+      "posted_at": "hace 1 día",
       "thumbnail": null,
       "apply_options": [
         {
@@ -413,12 +449,12 @@
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 21 horas",
+        "hace 1 día",
         "A tiempo completo"
       ],
       "job_id": "BXo-RVq_WULAiEa5AAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 21 horas",
+        "posted_at": "hace 1 día",
         "schedule_type": "A tiempo completo"
       }
     },
@@ -433,7 +469,7 @@
       "job_type": "A tiempo completo",
       "schedule_type": "A tiempo completo",
       "work_from_home": false,
-      "posted_at": "hace 8 horas",
+      "posted_at": "hace 11 horas",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhm5QNmHsO7abEVE6G7cTIYyVKBxMq3l4u22gn&s=0",
       "apply_options": [
         {
@@ -447,13 +483,13 @@
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 8 horas",
+        "hace 11 horas",
         "De 1.300 € a 1.650 € al mes",
         "A tiempo completo"
       ],
       "job_id": "OVbuPFlLQ7UgTTEyAAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 8 horas",
+        "posted_at": "hace 11 horas",
         "salary": "De 1.300 € a 1.650 € al mes",
         "schedule_type": "A tiempo completo"
       }
@@ -469,7 +505,7 @@
       "job_type": "A tiempo parcial",
       "schedule_type": "A tiempo parcial",
       "work_from_home": false,
-      "posted_at": "hace 13 horas",
+      "posted_at": "hace 16 horas",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC_pGNp-zoCtaGtYaz8QBtXbCd-kQ9f18WtnUO&s=0",
       "apply_options": [
         {
@@ -483,12 +519,12 @@
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 13 horas",
+        "hace 16 horas",
         "A tiempo parcial"
       ],
       "job_id": "uyNdi-DkzqyabBU8AAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 13 horas",
+        "posted_at": "hace 16 horas",
         "schedule_type": "A tiempo parcial"
       }
     },
@@ -571,7 +607,7 @@
       "job_type": "A tiempo parcial",
       "schedule_type": "A tiempo parcial",
       "work_from_home": false,
-      "posted_at": "hace 8 horas",
+      "posted_at": "hace 11 horas",
       "thumbnail": null,
       "apply_options": [
         {
@@ -585,12 +621,12 @@
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 8 horas",
+        "hace 11 horas",
         "A tiempo parcial"
       ],
       "job_id": "xi0cxxjE4qHSZnc3AAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 8 horas",
+        "posted_at": "hace 11 horas",
         "schedule_type": "A tiempo parcial"
       }
     },
@@ -605,7 +641,7 @@
       "job_type": "A tiempo completo",
       "schedule_type": "A tiempo completo",
       "work_from_home": false,
-      "posted_at": "hace 18 horas",
+      "posted_at": "hace 22 horas",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1jok0ihd4nTegK7JDNex7FikVFTu9oRPUsfSM&s=0",
       "apply_options": [
         {
@@ -643,12 +679,12 @@
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 18 horas",
+        "hace 22 horas",
         "A tiempo completo"
       ],
       "job_id": "5nkM0zpKp-kwrL_eAAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 18 horas",
+        "posted_at": "hace 22 horas",
         "schedule_type": "A tiempo completo"
       }
     },
@@ -663,7 +699,7 @@
       "job_type": "A tiempo completo",
       "schedule_type": "A tiempo completo",
       "work_from_home": false,
-      "posted_at": "hace 1 día",
+      "posted_at": "hace 2 días",
       "thumbnail": null,
       "apply_options": [
         {
@@ -677,13 +713,13 @@
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 1 día",
+        "hace 2 días",
         "De 1.400 € a 1.550 € al mes",
         "A tiempo completo"
       ],
       "job_id": "ucCwWfiuhDaQQcmaAAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 1 día",
+        "posted_at": "hace 2 días",
         "salary": "De 1.400 € a 1.550 € al mes",
         "schedule_type": "A tiempo completo"
       }
@@ -723,42 +759,78 @@
       }
     },
     {
-      "title": "Camarero/a (turno partido) - URSO Hotel & SPA",
-      "company_name": "Urso Hotel & SPA 5*",
-      "location": "Madrid",
-      "via": "Turijobs",
-      "url": "https://www.google.com/search?ibp=htl;jobs&q=camarero&htidocid=hrp0LfotLvM88s8lAAAAAA%3D%3D&hl=es-ES&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_03NMQrCQBBAUWxzBEGYSjRgVoQ0sVILLRTFkDpMskMS2WTW3QnkTB7B1otpOptf_he8JsH5gC06cqwQFtK7jsGik0bzElaQ3dMrnFjIwBzS2y6B_eftnz1pBE1ArTXEQB0cmStD020tYn2ilPcmqrygNGVUcqu4o4IH9eDCj8l9_UOtQaF8E6-HyHZVOMuc538N4nB8X1C7Rn8BdMuV_60AAAA&shmds=v1_Ac3VAoyV2m22agqlPy7ThBJmiUETxM6c7bIo2FaNqjvTPXHnpw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=camarero&htidocid=hrp0LfotLvM88s8lAAAAAA%3D%3D",
-      "description": "¡Únete al Hotel URSO & Spa y pasa a formar parte de un equipo dinámico y en constante desarrollo! Nos encantaría contar contigo para formar parte de nuestro equipo de sala como CAMARERO/A. Descripción del Hotel: URSO Hotel & SPA es un sofisticado hotel boutique de 5 estrellas. Un oasis en medio del asfalto, en pleno centro de Madrid. Concebido en una construcción palaciega de principios del Siglo XX, URSO conserva la estética neoclásica del palacio en el que se encuentra, combinando su carácter señorial de la arquitectura burguesa de Madrid con lo moderno, donde permite al huésped disfrutar del lujo de sentirse como en casa. Ofrece 79 amplias y luminosas habitaciones, incluyendo 15 Junior Suites y 5 Suites con terraza privada y un Spa con una zona de aguas, galardonado como mejor Spa de lujo y además de múltiples zonas para eventos privados. Además, ofrece un restaurante a la carta 'Casa Felisa' donde podrás disfrutar de la gastronomía tradicional de estilo madrileño, una buena manera de compartir ese momento especial con los tuyos. ¿Por qué elegir Urso? ¿Qué podemos ofrecerte? * Ambiente Dinámico y Colaborativo: En URSO Hotel & Spa, cada día es una nueva oportunidad para aprender y crecer en un entorno que valora tanto los valores como las ideas innovadoras. Puedes ser proactivo, asumir responsabilidades adicionales y contribuir significativamente al éxito del hotel. Además, disfrutarás de una cultura laboral que equilibra profesionalidad con diversión, en un equipo que se preocupa por tu bienestar y te hace sentir parte de una gran familia. * Cohesión y Compañerismo: Disfrutamos trabajando juntos, compartimos buenos momentos y, lo más importante, nos apoyamos mutuamente, independientemente del departamento al que pertenezcamos. Esta relación se va más allá, creando un sentimiento de comunidad que se traduce en un ambiente laboral positivo y enriquecedor. * Crecimiento y Desarrollo Continuos: En URSO Hotel & Spa, tu desarrollo personal y profesional es una prioridad. Ofrecemos un entorno que fomenta tu evolución mediante formación continua y feedback constructivo. Cada día, tendrás oportunidades para aprender algo nuevo, asumir desafíos y desarrollar tus habilidades. Participarás en diversos proyectos y programas de cross-training, y realizamos evaluaciones anuales de desempeño para asegurar tu avance continuo en la carrera. * Atención Personalizada a los Clientes: Al ser un hotel con un enfoque en el servicio personalizado, cada miembro del equipo tiene la oportunidad de conectar verdaderamente con los huéspedes, ofreciendo un trato cercano que marca la diferencia. ¡Aplica ahora y sé parte de nuestra familia! En el Hotel URSO, no solo serás parte de un equipo comprometido con la excelencia, sino que también experimentarás el valor de un entorno de trabajo que te apoya y te inspira a dar lo mejor de ti. ¡te estamos esperando!",
+      "title": "Camarero/a sala premium.",
+      "company_name": "adecco",
+      "location": "Segovia",
+      "via": "Adecco",
+      "url": "https://www.google.com/search?ibp=htl;jobs&q=camarero&htidocid=fdR9aQZGviqMFPp5AAAAAA%3D%3D&hl=es-ES&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_x3MvQ3CMBAGUNGmo6W6msJGSAgpdKRgAAaILs4nJ8jOGZ-DsgIr0bIYP80rX_VcVceGI2dksUzKgSllxHGOpqbz-6X3GT1TD0JMAUKY6CLiAzanoZSktbWqwXgtXEZnnEQrEzpZ7E06_dHq8P1T4IJ2f9gtJk1-u-Yezv27K7w8Rv4ATIdxRowAAAA&shmds=v1_Ac3VAow61OxMsXHbDJRCVXH0JwrxswitEKS3F_UxzUVz4EiPQg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=camarero&htidocid=fdR9aQZGviqMFPp5AAAAAA%3D%3D",
+      "description": "¿Te apasiona la hostelería de calidad y disfrutas ofreciendo una experiencia excelente al cliente? Buscamos un/a Camarero/a de Sala con experiencia consolidada para incorporarse a un proyecto estable dentro de un reconocido grupo empresarial de Segovia.\n\nTrabajarás en un restaurante ubicado en un entorno privilegiado, formando parte de un equipo profesional.\n\n¿Cuáles serán tus funciones?\n\n-Atención y servicio en sala, garantizando una experiencia impecable y cercana al cliente.\n\n- Toma de comandas y asesoramiento sobre la oferta gastronómica.\n\n- Preparación y montaje de mesas.\n\n- Servicio de alimentos y bebidas siguiendo estándares de calidad elevados.\n\n- Apoyo puntual en barra cuando las necesidades del servicio lo requieran.\n\n- Coordinación con cocina y resto del equipo para asegurar un servicio fluido.\n\n- Mantenimiento del orden y limpieza de las zonas de trabajo.\n\n\n\n\n\nEn Adecco creemos en la igualdad de oportunidades y apostamos por el Talento Sin Etiquetas\n\nRequisitos\n-Vehículo propio.\n\nExperiencia mínima de 5 años como camarero/a de sala en restaurantes, hoteles o establecimientos de nivel.\n\n-Valorable experiencia en restauración gastronómica o servicio premium.\n\n-Excelentes habilidades de atención al cliente y orientación al detalle.\n\n-Capacidad para trabajar con autonomía y en equipo.\n\n-Buena presencia e imagen profesional acorde al entorno del establecimiento.\n\n-Vehículo propio para desplazarse al centro de trabajo.\n\n-Residencia en Segovia o alrededores.\n\n¿Qué ofrecemos?\n-Contratación indefinida desde el inicio.\n\n-De lunes a Domingo, descanso de martes. Horario de 10/11:00 a 17/18:00.\n\n-Jornada completa de 40 horas semanales.\n\n-Incorporación a un proyecto estable y con recorrido profesional.\n\n-Buen ambiente de trabajo y equipo consolidado.\n\n-Posibilidad de formar parte de un grupo empresarial en expansión dentro del sector de la hostelería.\n\n-Entorno de trabajo exclusivo y cuidado.\n\n-Salario según experiencia aportada y valía profesional.",
       "salary": null,
       "job_type": "A tiempo completo",
       "schedule_type": "A tiempo completo",
       "work_from_home": false,
-      "posted_at": "hace 2 días",
-      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAj5pzzTR1CEPZGrwC1ojq7IhpNfExO7vxEOV3&s=0",
+      "posted_at": "hace 7 días",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO80g8WxHRCu7VZmDh65_U5mhrF3ZV9xppWLn4&s=0",
       "apply_options": [
         {
-          "source": "Turijobs",
-          "title": "Solicitar en Turijobs",
-          "link": "https://www.turijobs.com/es-es/oferta-trabajo/madrid/camarero-a-turno-partido-urso-hotel-spa/363506?utm_campaign=google_jobs_apply"
+          "source": "Adecco",
+          "title": "Solicitar en Adecco",
+          "link": "https://www.adecco.com/es-es/ofertas-trabajo/jobid/1a8c2d6626a7232d21559d3ad897860f"
         },
         {
-          "source": "Trabajo.org",
-          "title": "Solicitar en Trabajo.org",
-          "link": "https://es.trabajo.org/oferta-3206-f66c8520e2029f004750f309bcc78b79?utm_campaign=google_jobs_apply"
+          "source": "Talent.com",
+          "title": "Solicitar en Talent.com",
+          "link": "https://es.talent.com/view?id=647490567419931425"
+        },
+        {
+          "source": "Jobijoba",
+          "title": "Solicitar en Jobijoba",
+          "link": "https://www.jobijoba.es/oferta-empleo/69/ca8267df683bcc2250a1c75d586a3f9a?utm_campaign=google_jobs_apply"
+        },
+        {
+          "source": "JobLeads",
+          "title": "Solicitar en JobLeads",
+          "link": "https://www.jobleads.com/es/job/camarero-a-sala-premium--segovia--ebf4f7b3a64490170d84c0504c97c6a4d?utm_campaign=google_jobs_apply"
+        },
+        {
+          "source": "Job Today",
+          "title": "Solicitar directamente en Job Today",
+          "link": "https://jobtoday.com/es/trabajo/camarero-a-yGb0j9?utm_campaign=google_jobs_apply"
+        },
+        {
+          "source": "Milanuncios",
+          "title": "Solicitar en Milanuncios",
+          "link": "https://www.milanuncios.com/cocineros-y-camareros/camarero-a-coctelero-a-583518420.htm?utm_campaign=google_jobs_apply"
+        },
+        {
+          "source": "Jooble",
+          "title": "Solicitar en Jooble",
+          "link": "https://es.jooble.org/jdp/5804846265001130462?utm_campaign=google_jobs_apply"
+        },
+        {
+          "source": "Acciontrabajo",
+          "title": "Solicitar en Acciontrabajo",
+          "link": "https://esp.acciontrabajo.com/empleo-de-camarero-a-segovia-segovia-segovia-IZ2B6q09gEqRSBoMKGiLY?utm_campaign=google_jobs_apply"
         }
       ],
       "apply_links": [
-        "https://www.turijobs.com/es-es/oferta-trabajo/madrid/camarero-a-turno-partido-urso-hotel-spa/363506?utm_campaign=google_jobs_apply",
-        "https://es.trabajo.org/oferta-3206-f66c8520e2029f004750f309bcc78b79?utm_campaign=google_jobs_apply"
+        "https://www.adecco.com/es-es/ofertas-trabajo/jobid/1a8c2d6626a7232d21559d3ad897860f",
+        "https://es.talent.com/view?id=647490567419931425",
+        "https://www.jobijoba.es/oferta-empleo/69/ca8267df683bcc2250a1c75d586a3f9a?utm_campaign=google_jobs_apply",
+        "https://www.jobleads.com/es/job/camarero-a-sala-premium--segovia--ebf4f7b3a64490170d84c0504c97c6a4d?utm_campaign=google_jobs_apply",
+        "https://jobtoday.com/es/trabajo/camarero-a-yGb0j9?utm_campaign=google_jobs_apply",
+        "https://www.milanuncios.com/cocineros-y-camareros/camarero-a-coctelero-a-583518420.htm?utm_campaign=google_jobs_apply",
+        "https://es.jooble.org/jdp/5804846265001130462?utm_campaign=google_jobs_apply",
+        "https://esp.acciontrabajo.com/empleo-de-camarero-a-segovia-segovia-segovia-IZ2B6q09gEqRSBoMKGiLY?utm_campaign=google_jobs_apply"
       ],
       "job_highlights": null,
       "extensions": [
-        "hace 2 días",
+        "hace 7 días",
         "A tiempo completo"
       ],
-      "job_id": "hrp0LfotLvM88s8lAAAAAA==",
+      "job_id": "fdR9aQZGviqMFPp5AAAAAA==",
       "detected_extensions": {
-        "posted_at": "hace 2 días",
+        "posted_at": "hace 7 días",
         "schedule_type": "A tiempo completo"
       }
     }
@@ -768,54 +840,54 @@
       "name": "Ayer",
       "q": "camarero desde ayer",
       "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXMZuq0aJ2qkXvD-oCCWz4xRkxsn8SFy1bISHXr5-zcrktFMWAewkJM25Hj72LQex5t11mKN4wzyPu6HPLpcuBCGQlj0y0PtBxQiZw9wJsYoaOr9QmAIm_dxTk21fHK6fR37h1by51-_cYlnQxX-QiqJgvEQ1oquWHV9BjTqYbZNN4QZEZRoyqZX_0dq-y72nsPhEu4qy5Iltm4jXVwD0zFoLt5r9ptUXxrRdMojTt0HH7ph0rD5LVjO_uSQ89VgWGca8gUnjVnT30D5YPd5XAmsre1EO_HvxLLwQfybUDMPeJ8fYlzhuenvsiXkiOUaxPPMCU_MEotOz8-xxXL46OEzaOJ1z7mGWq1XCRZjspEzpI64uX",
-      "link": "https://www.google.com/search?sca_esv=847971fafb816b92&gl=es&hl=es&sxsrf=AKL5yDjH2EdcG2D2whXZV4lubKUBp0Z2KQ:1796158453828&q=camarero+desde+ayer&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXMZuq0aJ2qkXvD-oCCWz4xRkxsn8SFy1bISHXr5-zcrktFMWAewkJM25Hj72LQex5t11mKN4wzyPu6HPLpcuBCGQlj0y0PtBxQiZw9wJsYoaOr9QmAIm_dxTk21fHK6fR37h1by51-_cYlnQxX-QiqJgvEQ1oquWHV9BjTqYbZNN4QZEZRoyqZX_0dq-y72nsPhEu4qy5Iltm4jXVwD0zFoLt5r9ptUXxrRdMojTt0HH7ph0rD5LVjO_uSQ89VgWGca8gUnjVnT30D5YPd5XAmsre1EO_HvxLLwQfybUDMPeJ8fYlzhuenvsiXkiOUaxPPMCU_MEotOz8-xxXL46OEzaOJ1z7mGWq1XCRZjspEzpI64uX&udm=8&sa=X&ved=2ahUKEwiFzebUi7OYAxVDh1YBHfswPbEQkbEKegQIGhAC"
+      "link": "https://www.google.com/search?sca_esv=681b10b184f18b33&gl=es&hl=es&sxsrf=AKL5yDj0Q4ZTYbSoC8RoPplNtN-mqCJyow:1796170136038&q=camarero+desde+ayer&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXMZuq0aJ2qkXvD-oCCWz4xRkxsn8SFy1bISHXr5-zcrktFMWAewkJM25Hj72LQex5t11mKN4wzyPu6HPLpcuBCGQlj0y0PtBxQiZw9wJsYoaOr9QmAIm_dxTk21fHK6fR37h1by51-_cYlnQxX-QiqJgvEQ1oquWHV9BjTqYbZNN4QZEZRoyqZX_0dq-y72nsPhEu4qy5Iltm4jXVwD0zFoLt5r9ptUXxrRdMojTt0HH7ph0rD5LVjO_uSQ89VgWGca8gUnjVnT30D5YPd5XAmsre1EO_HvxLLwQfybUDMPeJ8fYlzhuenvsiXkiOUaxPPMCU_MEotOz8-xxXL46OEzaOJ1z7mGWq1XCRZjspEzpI64uX&udm=8&sa=X&ved=2ahUKEwjmvaeXt7OYAxUUHzQIHSm6LQYQkbEKegQIGhAC"
     },
     {
       "name": "Últimos 3 días",
       "q": "camarero en los últimos 3 días",
       "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXfBRaI2gQoAYnaCdGfwN84Q8t2ZQOTbo8ltmSIjVGR5bPeRYLRgsIAki580bmKfkUhmIdCSXDyePpY8EKyhKS1xDWyQnWtM-zuGrsYXTzBex4w8lB5LB0a4Ibw85NJupxqNQok1FS5hIaWv3VeKEhAfo_WHUPUYIk_0LudhZX23mopbqtdQZxFOwLfYvIBUjRaSCKsplpYOJXufKxOPEcr0jyDE_K5anAmXDp7B6rh7NRrI5lMCJbg_3CSLdabQbgZ9fa72KFVjgAkgQv9lOmMLRbfylERl0mJUvqPtuxbtrlJ5yRONPtX7dHEJ7sFsh7fNAObsQzJJ6xZBQ25rT6B861-TPSBu8byc0ZqmeWTN4idmRR",
-      "link": "https://www.google.com/search?sca_esv=847971fafb816b92&gl=es&hl=es&sxsrf=AKL5yDjH2EdcG2D2whXZV4lubKUBp0Z2KQ:1796158453828&q=camarero+en+los+%C3%BAltimos+3+d%C3%ADas&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfBRaI2gQoAYnaCdGfwN84Q8t2ZQOTbo8ltmSIjVGR5bPeRYLRgsIAki580bmKfkUhmIdCSXDyePpY8EKyhKS1xDWyQnWtM-zuGrsYXTzBex4w8lB5LB0a4Ibw85NJupxqNQok1FS5hIaWv3VeKEhAfo_WHUPUYIk_0LudhZX23mopbqtdQZxFOwLfYvIBUjRaSCKsplpYOJXufKxOPEcr0jyDE_K5anAmXDp7B6rh7NRrI5lMCJbg_3CSLdabQbgZ9fa72KFVjgAkgQv9lOmMLRbfylERl0mJUvqPtuxbtrlJ5yRONPtX7dHEJ7sFsh7fNAObsQzJJ6xZBQ25rT6B861-TPSBu8byc0ZqmeWTN4idmRR&udm=8&sa=X&ved=2ahUKEwiFzebUi7OYAxVDh1YBHfswPbEQkbEKegQIGhAD"
+      "link": "https://www.google.com/search?sca_esv=681b10b184f18b33&gl=es&hl=es&sxsrf=AKL5yDj0Q4ZTYbSoC8RoPplNtN-mqCJyow:1796170136038&q=camarero+en+los+%C3%BAltimos+3+d%C3%ADas&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfBRaI2gQoAYnaCdGfwN84Q8t2ZQOTbo8ltmSIjVGR5bPeRYLRgsIAki580bmKfkUhmIdCSXDyePpY8EKyhKS1xDWyQnWtM-zuGrsYXTzBex4w8lB5LB0a4Ibw85NJupxqNQok1FS5hIaWv3VeKEhAfo_WHUPUYIk_0LudhZX23mopbqtdQZxFOwLfYvIBUjRaSCKsplpYOJXufKxOPEcr0jyDE_K5anAmXDp7B6rh7NRrI5lMCJbg_3CSLdabQbgZ9fa72KFVjgAkgQv9lOmMLRbfylERl0mJUvqPtuxbtrlJ5yRONPtX7dHEJ7sFsh7fNAObsQzJJ6xZBQ25rT6B861-TPSBu8byc0ZqmeWTN4idmRR&udm=8&sa=X&ved=2ahUKEwjmvaeXt7OYAxUUHzQIHSm6LQYQkbEKegQIGhAD"
     },
     {
       "name": "Última semana",
       "q": "camarero en la última semana",
       "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXDuR0ZyvcfMFSEK9JPdR8C1VUP3lsK5wLwFheZdfL9fAyol9AEPubA834JmFb0PkDFz8UZWj1eEhRwueTj9J511ttU3-3NftoUsH8xc5tzNjiKE8N8vcX3QS0pSJknP-IoDKWmEYcIHNCehAjQHfhm7Mnzb5CfsUBbZpPnMYk_Amj2xheJVW2Eir7qEyt-WHxq_utJ-tTiioZ1DgtvVBGmG0Z28jl6UQhTSbH77gJk8LoTUV3zyZBk0PiQSzKkyxlK5NR43bZ7KTuinsaZ7yW7nKuNY1hKTeS2-6X0Vk5J3WeTUFAgIWVay-ftLerRzn9Q3dQ2W5GthUp4XGOOlKRsro7Dsdmr3kLhOSzD_ZSWAOnahUr",
-      "link": "https://www.google.com/search?sca_esv=847971fafb816b92&gl=es&hl=es&sxsrf=AKL5yDjH2EdcG2D2whXZV4lubKUBp0Z2KQ:1796158453828&q=camarero+en+la+%C3%BAltima+semana&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDuR0ZyvcfMFSEK9JPdR8C1VUP3lsK5wLwFheZdfL9fAyol9AEPubA834JmFb0PkDFz8UZWj1eEhRwueTj9J511ttU3-3NftoUsH8xc5tzNjiKE8N8vcX3QS0pSJknP-IoDKWmEYcIHNCehAjQHfhm7Mnzb5CfsUBbZpPnMYk_Amj2xheJVW2Eir7qEyt-WHxq_utJ-tTiioZ1DgtvVBGmG0Z28jl6UQhTSbH77gJk8LoTUV3zyZBk0PiQSzKkyxlK5NR43bZ7KTuinsaZ7yW7nKuNY1hKTeS2-6X0Vk5J3WeTUFAgIWVay-ftLerRzn9Q3dQ2W5GthUp4XGOOlKRsro7Dsdmr3kLhOSzD_ZSWAOnahUr&udm=8&sa=X&ved=2ahUKEwiFzebUi7OYAxVDh1YBHfswPbEQkbEKegQIGhAE"
+      "link": "https://www.google.com/search?sca_esv=681b10b184f18b33&gl=es&hl=es&sxsrf=AKL5yDj0Q4ZTYbSoC8RoPplNtN-mqCJyow:1796170136038&q=camarero+en+la+%C3%BAltima+semana&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDuR0ZyvcfMFSEK9JPdR8C1VUP3lsK5wLwFheZdfL9fAyol9AEPubA834JmFb0PkDFz8UZWj1eEhRwueTj9J511ttU3-3NftoUsH8xc5tzNjiKE8N8vcX3QS0pSJknP-IoDKWmEYcIHNCehAjQHfhm7Mnzb5CfsUBbZpPnMYk_Amj2xheJVW2Eir7qEyt-WHxq_utJ-tTiioZ1DgtvVBGmG0Z28jl6UQhTSbH77gJk8LoTUV3zyZBk0PiQSzKkyxlK5NR43bZ7KTuinsaZ7yW7nKuNY1hKTeS2-6X0Vk5J3WeTUFAgIWVay-ftLerRzn9Q3dQ2W5GthUp4XGOOlKRsro7Dsdmr3kLhOSzD_ZSWAOnahUr&udm=8&sa=X&ved=2ahUKEwjmvaeXt7OYAxUUHzQIHSm6LQYQkbEKegQIGhAE"
     },
     {
       "name": "Último mes",
       "q": "camarero en el último mes",
       "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXw-qcOFtk91bvmKlxgZ7q7AFWUaLWuQGlkuuNoiDwlrhLbQRuDskzLwZJq80pmYFsdjG6wa4R5NSVdGNtvwKW06MrU6SlpQREvrytJ28pq1vwGRYXm9IZQ0kSwMYuGTvVZJBQXfsJ4nXTwgaCqsS06B7B3ZJkBqpR50y83GkviCDrTVnDio0MJKLociPp2DxRXeuBluIF6S2-0LwiyOhhEVLKyQQHcq7n-H4GbnWfC_NJhenpP_99mDt4bEtCqzUKRehXxjri_1iiXJciANaseXhKb4rR3_kxqfJKsccBkwxPJOsD13WZUnFNNMGfVJJdvaq3yaDZXHVdp9T0IPnTGYlItYS-9oUq8cuzNSBxewBddm0e",
-      "link": "https://www.google.com/search?sca_esv=847971fafb816b92&gl=es&hl=es&sxsrf=AKL5yDjH2EdcG2D2whXZV4lubKUBp0Z2KQ:1796158453828&q=camarero+en+el+%C3%BAltimo+mes&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXw-qcOFtk91bvmKlxgZ7q7AFWUaLWuQGlkuuNoiDwlrhLbQRuDskzLwZJq80pmYFsdjG6wa4R5NSVdGNtvwKW06MrU6SlpQREvrytJ28pq1vwGRYXm9IZQ0kSwMYuGTvVZJBQXfsJ4nXTwgaCqsS06B7B3ZJkBqpR50y83GkviCDrTVnDio0MJKLociPp2DxRXeuBluIF6S2-0LwiyOhhEVLKyQQHcq7n-H4GbnWfC_NJhenpP_99mDt4bEtCqzUKRehXxjri_1iiXJciANaseXhKb4rR3_kxqfJKsccBkwxPJOsD13WZUnFNNMGfVJJdvaq3yaDZXHVdp9T0IPnTGYlItYS-9oUq8cuzNSBxewBddm0e&udm=8&sa=X&ved=2ahUKEwiFzebUi7OYAxVDh1YBHfswPbEQkbEKegQIGhAF"
+      "link": "https://www.google.com/search?sca_esv=681b10b184f18b33&gl=es&hl=es&sxsrf=AKL5yDj0Q4ZTYbSoC8RoPplNtN-mqCJyow:1796170136038&q=camarero+en+el+%C3%BAltimo+mes&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXw-qcOFtk91bvmKlxgZ7q7AFWUaLWuQGlkuuNoiDwlrhLbQRuDskzLwZJq80pmYFsdjG6wa4R5NSVdGNtvwKW06MrU6SlpQREvrytJ28pq1vwGRYXm9IZQ0kSwMYuGTvVZJBQXfsJ4nXTwgaCqsS06B7B3ZJkBqpR50y83GkviCDrTVnDio0MJKLociPp2DxRXeuBluIF6S2-0LwiyOhhEVLKyQQHcq7n-H4GbnWfC_NJhenpP_99mDt4bEtCqzUKRehXxjri_1iiXJciANaseXhKb4rR3_kxqfJKsccBkwxPJOsD13WZUnFNNMGfVJJdvaq3yaDZXHVdp9T0IPnTGYlItYS-9oUq8cuzNSBxewBddm0e&udm=8&sa=X&ved=2ahUKEwjmvaeXt7OYAxUUHzQIHSm6LQYQkbEKegQIGhAF"
     },
     {
       "name": "Tiempo completo",
       "q": "camarero tiempo completo",
       "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXoq0ZkZY5z__k_oWhT7PA9ql6UNyKnZqo64QfE_mlLKOeZYP5fRaIfzPJ_mC05xAjzq4zD-Rzevag4qhW1y_3uYQlMKIOcMY9Dyzeio1oNkIdFPSoA2LATozx4r2usfY7aMQCgcFAzyzrIDogfxi65i6OLRGtvdWql29QaWVQXsvWuiGJwoFEw5xQitti9oIwKUVzE1W2HTdB-Sola1im6ornR1UOuTw11oM9XsukwiuYY-Vht8dyoIzmemZcdOsCla5gEcS4t7cqg2wlmmxf9pNVIuxa8dbAUPWnBOCca_6eOKzR1ijf2MauIKLRgPfTQ4HdteZUEahPIPt9IF18_ZYvEeI",
-      "link": "https://www.google.com/search?sca_esv=847971fafb816b92&gl=es&hl=es&sxsrf=AKL5yDjH2EdcG2D2whXZV4lubKUBp0Z2KQ:1796158453828&q=camarero+tiempo+completo&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXoq0ZkZY5z__k_oWhT7PA9ql6UNyKnZqo64QfE_mlLKOeZYP5fRaIfzPJ_mC05xAjzq4zD-Rzevag4qhW1y_3uYQlMKIOcMY9Dyzeio1oNkIdFPSoA2LATozx4r2usfY7aMQCgcFAzyzrIDogfxi65i6OLRGtvdWql29QaWVQXsvWuiGJwoFEw5xQitti9oIwKUVzE1W2HTdB-Sola1im6ornR1UOuTw11oM9XsukwiuYY-Vht8dyoIzmemZcdOsCla5gEcS4t7cqg2wlmmxf9pNVIuxa8dbAUPWnBOCca_6eOKzR1ijf2MauIKLRgPfTQ4HdteZUEahPIPt9IF18_ZYvEeI&udm=8&sa=X&ved=2ahUKEwiFzebUi7OYAxVDh1YBHfswPbEQkbEKegQIGxAC"
+      "link": "https://www.google.com/search?sca_esv=681b10b184f18b33&gl=es&hl=es&sxsrf=AKL5yDj0Q4ZTYbSoC8RoPplNtN-mqCJyow:1796170136038&q=camarero+tiempo+completo&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXoq0ZkZY5z__k_oWhT7PA9ql6UNyKnZqo64QfE_mlLKOeZYP5fRaIfzPJ_mC05xAjzq4zD-Rzevag4qhW1y_3uYQlMKIOcMY9Dyzeio1oNkIdFPSoA2LATozx4r2usfY7aMQCgcFAzyzrIDogfxi65i6OLRGtvdWql29QaWVQXsvWuiGJwoFEw5xQitti9oIwKUVzE1W2HTdB-Sola1im6ornR1UOuTw11oM9XsukwiuYY-Vht8dyoIzmemZcdOsCla5gEcS4t7cqg2wlmmxf9pNVIuxa8dbAUPWnBOCca_6eOKzR1ijf2MauIKLRgPfTQ4HdteZUEahPIPt9IF18_ZYvEeI&udm=8&sa=X&ved=2ahUKEwjmvaeXt7OYAxUUHzQIHSm6LQYQkbEKegQIGxAC"
     },
     {
       "name": "Tiempo parcial",
       "q": "camarero tiempo parcial",
       "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXvX86SbX-Z9qPgh88Odf0st0v4RxGcyhOWnsgGQn6f2_lMyLhxytUWWjToX6siopRjMjFbJBbavKnf15cD1_sv8p0lQ7rmiYPbP86pl6jbHu19fVwz1aO4sgNa-_2rIEZUP3Q_7qKmdRTxmumPacIysy4gvaFO8-pbsdJW_fQK71lfkwQfkGYbCW43QHhAKpGvz7cUTCU5NAWSqQkGs34VCb1NOl9iJbtnEFjYVccDNMqHSk2UWY_BxdAKA-t5GDJi9Uy5hGsMAIUGdNx0Rx6eYYV7O5AnOSwC-cMQxyHlf1tsPte2zGV3M_LPCbMvJgsMwbh6M-CACXSUHwuISlAqPr6xc4",
-      "link": "https://www.google.com/search?sca_esv=847971fafb816b92&gl=es&hl=es&sxsrf=AKL5yDjH2EdcG2D2whXZV4lubKUBp0Z2KQ:1796158453828&q=camarero+tiempo+parcial&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXvX86SbX-Z9qPgh88Odf0st0v4RxGcyhOWnsgGQn6f2_lMyLhxytUWWjToX6siopRjMjFbJBbavKnf15cD1_sv8p0lQ7rmiYPbP86pl6jbHu19fVwz1aO4sgNa-_2rIEZUP3Q_7qKmdRTxmumPacIysy4gvaFO8-pbsdJW_fQK71lfkwQfkGYbCW43QHhAKpGvz7cUTCU5NAWSqQkGs34VCb1NOl9iJbtnEFjYVccDNMqHSk2UWY_BxdAKA-t5GDJi9Uy5hGsMAIUGdNx0Rx6eYYV7O5AnOSwC-cMQxyHlf1tsPte2zGV3M_LPCbMvJgsMwbh6M-CACXSUHwuISlAqPr6xc4&udm=8&sa=X&ved=2ahUKEwiFzebUi7OYAxVDh1YBHfswPbEQkbEKegQIGxAD"
+      "link": "https://www.google.com/search?sca_esv=681b10b184f18b33&gl=es&hl=es&sxsrf=AKL5yDj0Q4ZTYbSoC8RoPplNtN-mqCJyow:1796170136038&q=camarero+tiempo+parcial&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXvX86SbX-Z9qPgh88Odf0st0v4RxGcyhOWnsgGQn6f2_lMyLhxytUWWjToX6siopRjMjFbJBbavKnf15cD1_sv8p0lQ7rmiYPbP86pl6jbHu19fVwz1aO4sgNa-_2rIEZUP3Q_7qKmdRTxmumPacIysy4gvaFO8-pbsdJW_fQK71lfkwQfkGYbCW43QHhAKpGvz7cUTCU5NAWSqQkGs34VCb1NOl9iJbtnEFjYVccDNMqHSk2UWY_BxdAKA-t5GDJi9Uy5hGsMAIUGdNx0Rx6eYYV7O5AnOSwC-cMQxyHlf1tsPte2zGV3M_LPCbMvJgsMwbh6M-CACXSUHwuISlAqPr6xc4&udm=8&sa=X&ved=2ahUKEwjmvaeXt7OYAxUUHzQIHSm6LQYQkbEKegQIGxAD"
     },
     {
       "name": "Con contrato",
       "q": "camarero con contrato",
       "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXv0ca1x7zXIvfaQ9pxmNWFleqU9qPmDs1uYjF5ypnQZOkiQZ_HbZf-e1YOErPXX9zyrMVMhcdzaNwcxsHBne87A3HE7hL-RzPwyUszI-Po4z4bcD8QjVZxUmm5CJQ33vtywJarSa4PRywyHrLPxA0YmoIecFeKTqCO5PRqPkBUtr0M8w9aP3KFLnr93f2bQCFW5PdlLCpyrKkIT-gjzT25wfH4gUdL4H-nxYe6emz2ko7_L0fUaRBbaHdrBe3Tda5zgqe9coyBmH3gVVUhp24c9Aa_DRtqWNByB7nFF-88HxNNg9xH99so8pHilumx5OeWj5TNW-uqUSRLqL-9jCYHB2hyi8",
-      "link": "https://www.google.com/search?sca_esv=847971fafb816b92&gl=es&hl=es&sxsrf=AKL5yDjH2EdcG2D2whXZV4lubKUBp0Z2KQ:1796158453828&q=camarero+con+contrato&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXv0ca1x7zXIvfaQ9pxmNWFleqU9qPmDs1uYjF5ypnQZOkiQZ_HbZf-e1YOErPXX9zyrMVMhcdzaNwcxsHBne87A3HE7hL-RzPwyUszI-Po4z4bcD8QjVZxUmm5CJQ33vtywJarSa4PRywyHrLPxA0YmoIecFeKTqCO5PRqPkBUtr0M8w9aP3KFLnr93f2bQCFW5PdlLCpyrKkIT-gjzT25wfH4gUdL4H-nxYe6emz2ko7_L0fUaRBbaHdrBe3Tda5zgqe9coyBmH3gVVUhp24c9Aa_DRtqWNByB7nFF-88HxNNg9xH99so8pHilumx5OeWj5TNW-uqUSRLqL-9jCYHB2hyi8&udm=8&sa=X&ved=2ahUKEwiFzebUi7OYAxVDh1YBHfswPbEQkbEKegQIGxAE"
+      "link": "https://www.google.com/search?sca_esv=681b10b184f18b33&gl=es&hl=es&sxsrf=AKL5yDj0Q4ZTYbSoC8RoPplNtN-mqCJyow:1796170136038&q=camarero+con+contrato&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXv0ca1x7zXIvfaQ9pxmNWFleqU9qPmDs1uYjF5ypnQZOkiQZ_HbZf-e1YOErPXX9zyrMVMhcdzaNwcxsHBne87A3HE7hL-RzPwyUszI-Po4z4bcD8QjVZxUmm5CJQ33vtywJarSa4PRywyHrLPxA0YmoIecFeKTqCO5PRqPkBUtr0M8w9aP3KFLnr93f2bQCFW5PdlLCpyrKkIT-gjzT25wfH4gUdL4H-nxYe6emz2ko7_L0fUaRBbaHdrBe3Tda5zgqe9coyBmH3gVVUhp24c9Aa_DRtqWNByB7nFF-88HxNNg9xH99so8pHilumx5OeWj5TNW-uqUSRLqL-9jCYHB2hyi8&udm=8&sa=X&ved=2ahUKEwjmvaeXt7OYAxUUHzQIHSm6LQYQkbEKegQIGxAE"
     },
     {
       "name": "Prácticas",
       "q": "camarero prácticas",
       "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXRM_chQ1cdboTCnPdups3opTXl65TvZzccJi9Xg_jXvVCYUcKaZAhTMn4Xe31d5VCrxvja8Yf83iYHunUA7kPnkWl6rrs9n54VUwHcyWtnLo3Zp5Xrlj6foAn5h9xfV5ZG2DbZnLIaUG6O99rK2ae3zznB8V5eYr9eKtpy9KK9o2ivAi9bViX01PUcnoPT3qpf6Iwexzrjd4x5DzH1_jnvYcXXLoQzYE0bkZud8-SfYAHsF2uzy671-iMxQ7IQg1t52tMWKeeYhJgU2dJCaPqPXGzRenwfav7t9krPTJiZGTXkxzKzOAE58GQerAEwTyA5YA1RlmaiVAysCl90nSxHYrLSmg",
-      "link": "https://www.google.com/search?sca_esv=847971fafb816b92&gl=es&hl=es&sxsrf=AKL5yDjH2EdcG2D2whXZV4lubKUBp0Z2KQ:1796158453828&q=camarero+pr%C3%A1cticas&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXRM_chQ1cdboTCnPdups3opTXl65TvZzccJi9Xg_jXvVCYUcKaZAhTMn4Xe31d5VCrxvja8Yf83iYHunUA7kPnkWl6rrs9n54VUwHcyWtnLo3Zp5Xrlj6foAn5h9xfV5ZG2DbZnLIaUG6O99rK2ae3zznB8V5eYr9eKtpy9KK9o2ivAi9bViX01PUcnoPT3qpf6Iwexzrjd4x5DzH1_jnvYcXXLoQzYE0bkZud8-SfYAHsF2uzy671-iMxQ7IQg1t52tMWKeeYhJgU2dJCaPqPXGzRenwfav7t9krPTJiZGTXkxzKzOAE58GQerAEwTyA5YA1RlmaiVAysCl90nSxHYrLSmg&udm=8&sa=X&ved=2ahUKEwiFzebUi7OYAxVDh1YBHfswPbEQkbEKegQIGxAF"
+      "link": "https://www.google.com/search?sca_esv=681b10b184f18b33&gl=es&hl=es&sxsrf=AKL5yDj0Q4ZTYbSoC8RoPplNtN-mqCJyow:1796170136038&q=camarero+pr%C3%A1cticas&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXRM_chQ1cdboTCnPdups3opTXl65TvZzccJi9Xg_jXvVCYUcKaZAhTMn4Xe31d5VCrxvja8Yf83iYHunUA7kPnkWl6rrs9n54VUwHcyWtnLo3Zp5Xrlj6foAn5h9xfV5ZG2DbZnLIaUG6O99rK2ae3zznB8V5eYr9eKtpy9KK9o2ivAi9bViX01PUcnoPT3qpf6Iwexzrjd4x5DzH1_jnvYcXXLoQzYE0bkZud8-SfYAHsF2uzy671-iMxQ7IQg1t52tMWKeeYhJgU2dJCaPqPXGzRenwfav7t9krPTJiZGTXkxzKzOAE58GQerAEwTyA5YA1RlmaiVAysCl90nSxHYrLSmg&udm=8&sa=X&ved=2ahUKEwjmvaeXt7OYAxUUHzQIHSm6LQYQkbEKegQIGxAF"
     }
   ],
   "pagination": {
     "current": 1,
-    "next": "2.EvcCCrcCQUREYldlWWJzaWRjakJoRnpCS1Rodk9vVGZzRTFSWWI2ai10c0VMVXBhS3RSdWNsOGQzWFhwWUl4a2tNNlJDOGNQbEUtUDRhNWVjMkxOWjNhTkx4QkFYZzdlM0pEY0ctLVZhbDU1Nl9GcHh4TXVfM3RhdEJqOURaendadWpBLWxpbnctRF80eThHb2FEUDUyWWtrQUpwQndvUWRmRmd3clJwV2ZuZzZnemhSQ2JJQzRRU3dYakRZMmNTbldELV9PSkRyRTNiYXBIMXNwSTJWbGRCZFlJRGllelQ5S3lKdmFQejJ3Wm5MWmdmdy1LejE2bXJCOW5oeEhWZk10ZmNtNHZJbTFRZWUwQjBUYkdObFZ1c2NCZjdUQ0xidW5uVnFrRFUtUUc0MEJvVjVLU1FyN0JuVXhIZ2cSFzlUTVBhOFgtTWNPTzJyb1AtLUgwaVFzGiJBSE4wRTdFVDF5Q0VsdmFuSEJ2RjAzWnhrc0x4SWY4dXl3",
+    "next": "2.EvYCCrcCQUREYldlYU56dGpVZlRSMGVkM0lzeFhUckt0NmIwa3kxZ1dUV2pqVk4zTVc2eWhmZmpxbjBjRFl3ME1mV1k2R3otSjd4Tnc2V1hpcXB5elJpLU1YY3BQSTA3eUxUV09OMDdiaHBBc1B6SnFGOXJtSXNMYl9CY2lPX0pKWkRvZV9JdEZQckRpTk9UTGpfc3hpckFoSmJJbVhPek0wdm5HVS12LWVra2FET0NWck81WmM4UW01ZGs3bVdCbjFYR1FCamJxeV9HRGZROXZsaGJYemFZenF4ci1zeXk2M2ZFQzRncVZoelRVXzdsQk95S2pZUzRLT25zanllM0hlWUdnMFYtc3hlSVNGOUhNQTllT0ZrenNKdXpKamhvZEtFdXl0RlRnc3c1TXUtdzBXNWVtSzdHMl9hYjASFm1HRVBhLWFSQVpTLTBQRVBxZlMyTVEaIkFITjBFN0Y5Nk9QbWFHSVNsRFNZVDRWMGg1ZHQyZC1KR1E",
     "total_results": null,
     "total_pages": null,
     "page_no": {}
